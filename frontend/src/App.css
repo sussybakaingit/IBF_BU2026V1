@@ -1,0 +1,7 @@
+/* App-level styles kept minimal — all design tokens live in index.css */
+.App {
+    background: var(--ibf-bg);
+    color: var(--ibf-text);
+    min-height: 100vh;
+    position: relative;
+}
